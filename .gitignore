@@ -1,0 +1,21 @@
+# Fichiers produits par Maven
+target/
+
+# Dictionnaires et fichiers générés (trop volumineux : ne pas les versionner ni les rendre)
+*.dict
+*.index
+words*.txt
+filtered_words.txt
+chartable*.txt
+*.bz2
+
+# Outil fourni par l'enseignant, utilisé à côté du projet
+javanetworkize/
+
+# Réglages d'Eclipse
+.classpath
+.project
+.settings/
+
+# Source du rapport (doc.pdf est généré à partir de ce dossier)
+.source_doc/
