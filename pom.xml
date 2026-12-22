@@ -54,7 +54,7 @@
 	            <version>3.5.2</version>
 	        </plugin>
 	
-	        <!-- Compilation Java 17 -->
+	        <!-- Compilation Java 25 -->
 	        <plugin>
 	            <groupId>org.apache.maven.plugins</groupId>
 	            <artifactId>maven-compiler-plugin</artifactId>
